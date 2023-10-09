@@ -5,6 +5,7 @@ Welcome to the vynils_mobile wiki!
 ## Inception
 - [Integrantes del equipo](Integrantes-del-equipo)
 - [Backlog]()
+- [Diseño de UX/UI]()
 
 
 ## Sprint 1
