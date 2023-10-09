@@ -1,4 +1,4 @@
-## Equipo
+## Integrantes
 
 | Apellidos | Nombres | Correo @uniandes | Usuario de GitHub |
 | --------- | ------- | ---------------- | ----------------- |
