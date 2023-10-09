@@ -3,6 +3,10 @@
 ## Inception
 - [Integrantes del equipo](Integrantes-del-equipo)
 - [Backlog]()
+- Reuniones
+  - [Semana 1]()
+  - [Semana 2]()
+
 
 
 ## Sprint 1
