@@ -1,7 +1,7 @@
 # Menú
 
 ## Inception
-- [Contrato de equipo](Equipo-y-reglas-de-seguimiento)
+- [Contrato de equipo](Contrato-de-equipo)
 - [Backlog]()
 - Reuniones
   - [Semana 1]()
