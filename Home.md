@@ -4,6 +4,8 @@ Welcome to the vynils_mobile wiki!
 
 ## Inception
 - [Integrantes del equipo](Integrantes-del-equipo)
+- [Backlog]()
+
 
 ## Sprint 1
 
