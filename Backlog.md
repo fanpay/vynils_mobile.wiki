@@ -1,9 +1,9 @@
 > El _Link_ que se presenta en la columna **HU** contiene la definición de la historia de usuario y las tareas asociadas.
 
-HU | Nombre | PHU | Sprint
--- | -- | -- | --
-[HU01](HU01) | Consultar catalogo albumes |  | 
-[HU02](HU02) | Consultar información detallada de un álbum |  | 
+HU | Nombre | PHU | Sprint | Responsable
+:--: | :--: | :--: | :--: | :--:
+[HU01](HU01) | Consultar catalogo albumes |  | | Esneider Velandia Gonzalez |
+[HU02](HU02) | Consultar información detallada de un álbum |  | | Esneider Velandia Gonzalez |
 HU03 | Consultar el listado de Artistas |  | 
 HU04 | Consultar la informacion detallada del artista |  | 
 HU05 | Consultar listado de coleccionistas |
