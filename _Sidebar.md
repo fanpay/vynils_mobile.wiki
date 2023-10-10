@@ -3,9 +3,7 @@
 ## Inception
 - [Contrato de equipo](Contrato-de-equipo)
 - [Backlog](Backlog)
-- Reuniones
-  - [Semana 1]()
-  - [Semana 2]()
+- [Reuniones]()
 
 
 
