@@ -1,0 +1,12 @@
+
+
+HU (Tareas) | Nombre | PHU | Sprint
+-- | -- | -- | --
+HU01 | Consultar catalogo albumes |  | 
+HU02 | Consultar información detallada de un álbum |  | 
+HU03 | Consultar el listado de Artistas |  | 
+HU04 | Consultar la informacion detallada del artista |  | 
+HU05 | Consultar listado de coleccionistas |
+HU06 | Consultar la información detallada de coleccionista |
+HU07 | Crear Album |  | 
+HU08 | Asociar tracks con un album | |
