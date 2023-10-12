@@ -17,3 +17,7 @@ Todos los Lunes de cada semana del ciclo a las 8:30pm ~ 9:30pm.
 * Medio de comunicación por Slack
 * Tratar de terminar el trabajo grupal de la semana a más tardar el viernes
 * Pedir ayuda al equipo si has estado estancado en un problema por mas de 1 hora
+* Movimiento de las tarjetas en el tablero Kanban en tiempo real
+* Daily meeting para revisar avances (15 min)
+* Seguimiento asincrónico por slack de las tareas asignadas
+ 
