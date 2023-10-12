@@ -9,7 +9,7 @@
 
 ## Horario de seguimiento
 
-Todos los Lunes de cada semana del ciclo a las 6:00pm ~ 7:00pm.
+Todos los Lunes de cada semana del ciclo a las 8:30pm ~ 9:30pm.
 
 ## Reglas de trabajo
 Las reglas de trabajo definidas por el equipo
