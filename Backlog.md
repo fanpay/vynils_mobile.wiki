@@ -4,8 +4,8 @@ HU | Nombre | PHU | Sprint | Responsable
 :--: | :--: | :--: | :--: | :--:
 [HU01](HU01) | Consultar catalogo albumes |  | | Esneider Velandia Gonzalez |
 [HU02](HU02) | Consultar información detallada de un álbum |  | | Esneider Velandia Gonzalez |
-[HU03](HU03) | Consultar el listado de Artistas |  | Sebastian Mascareno Dagnino
-[HU04](HU04) | Consultar la informacion detallada del artista |  | Sebastian Mascareno Dagnino 
+[HU03](HU03) | Consultar el listado de Artistas |  | |Sebastian Mascareno Dagnino
+[HU04](HU04) | Consultar la informacion detallada del artista |  | | Sebastian Mascareno Dagnino 
 HU05 | Consultar listado de coleccionistas |
 HU06 | Consultar la información detallada de coleccionista |
 HU07 | Crear Album |  | 
