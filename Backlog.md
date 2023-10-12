@@ -8,5 +8,5 @@ HU | Nombre | PHU | Sprint | Responsable
 [HU04](HU04) | Consultar la informacion detallada del artista |  | | Sebastian Mascareno Dagnino 
 HU05 | Consultar listado de coleccionistas |
 HU06 | Consultar la información detallada de coleccionista |
-HU07 | Crear Album |  | 
-HU08 | Asociar tracks con un album | |
+HU07 | Crear Album | Fabián Andrés Payan Meneses | 
+HU08 | Asociar tracks con un album | Fabián Andrés Payan Meneses |
