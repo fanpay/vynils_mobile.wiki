@@ -3,6 +3,7 @@
 ## Inception
 - [Contrato de equipo](Contrato-de-equipo)
 - [Backlog](Backlog)
+- [Flujo de trabajo](Flujo-de-trabajo)
 - [Diseño de UI]()
 - [Retrospectiva]()
 - [Reuniones](Reuniones-inception)
