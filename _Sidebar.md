@@ -6,7 +6,7 @@
 - [Flujo de trabajo](Flujo-de-trabajo)
 - [Diseño de UI]()
 - [Retrospectiva]()
-- [Reuniones](Reuniones-inception)
+- [Reuniones](Reuniones)
 
 
 
