@@ -1,4 +1,4 @@
-# Menú
+# 🎧 Vinilos App
 
 ## Inception
 - [Contrato de equipo](Contrato-de-equipo)
