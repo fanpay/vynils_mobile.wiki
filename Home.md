@@ -5,8 +5,10 @@
 - [Backlog](Backlog)
 - [Flujo de trabajo](Flujo-de-trabajo)
 - [Diseño de UI]()
+- [Especificaciones BackEnd Vinilos](BackEnd-Vinilos)
 - [Retrospectiva]()
 - [Reuniones](Reuniones)
+
 
 
 
