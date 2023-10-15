@@ -1,1 +1,1 @@
-[Enlace al prototipo navegable](https://www.figma.com/file/Tm6AoZp1eo7ANAPbX4bOBr/Apps-Mobil-Prototipo-Navegable?type=design&node-id=0%3A1&mode=design&t=Nd6Qw7mmiBO0Gv3v-1)
+[Enlace al prototipo navegable](https://www.figma.com/proto/Tm6AoZp1eo7ANAPbX4bOBr/Apps-Mobil-Prototipo-Navegable?type=design&node-id=1-3&t=tUIIM4zISfjqAX56-1&scaling=scale-down&page-id=0%3A1&mode=design)
