@@ -7,7 +7,7 @@
 - [Flujo de trabajo](Flujo-de-trabajo)
 - [Diseño de UI](Diseño-de-UI)
 - [Especificaciones BackEnd Vinilos](BackEnd-Vinilos)
-- [Retrospectiva]()
+- [Retrospectiva](Retrospectiva)
 - [Reuniones](Reuniones)
 
 
