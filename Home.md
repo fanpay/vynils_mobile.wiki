@@ -7,8 +7,8 @@
 - [Flujo de trabajo](Flujo-de-trabajo)
 - [Diseño de UI](Diseño-de-UI)
 - [Especificaciones BackEnd Vinilos](BackEnd-Vinilos)
-- [Reuniones](Reuniones)
 - [Retrospectiva](https://miro.com/app/board/uXjVNW291A0=/?share_link_id=257192792883)
+- [Reuniones](Reuniones)
 
 
 ## Sprint 1
