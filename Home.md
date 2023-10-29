@@ -5,7 +5,7 @@
 - [Contrato de equipo semana 2](Contrato-de-equipo2)
 - [Backlog](Backlog)
 - [Flujo de trabajo](Flujo-de-trabajo)
-- [Diseño de UI](Diseño-de-UI)
+- [Diseño de UI - Figma](https://www.figma.com/proto/Tm6AoZp1eo7ANAPbX4bOBr/Apps-Mobil-Prototipo-Navegable?type=design&node-id=1-3&t=vpiC7lNnaj9BtQBp-1&scaling=scale-down&page-id=0%3A1&mode=design)
 - [Especificaciones BackEnd Vinilos](BackEnd-Vinilos)
 - [Reuniones](Reuniones)
 - [Retrospectiva](https://miro.com/app/board/uXjVNW291A0=/?share_link_id=257192792883)
