@@ -12,7 +12,7 @@
 
 
 ## Sprint 1
-- [Tablero de trabajo -Sprint 1]()
+- [Tablero de trabajo - Sprint 1](https://github.com/users/fanpay/projects/4/views/1)
 - [Reuniones](Reuniones)
 - Retrospectiva S1
 
