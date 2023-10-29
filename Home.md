@@ -7,13 +7,13 @@
 - [Flujo de trabajo](Flujo-de-trabajo)
 - [Diseño de UI](Diseño-de-UI)
 - [Especificaciones BackEnd Vinilos](BackEnd-Vinilos)
-- [Retrospectiva](https://miro.com/app/board/uXjVNW291A0=/?share_link_id=257192792883)
 - [Reuniones](Reuniones)
+- [Retrospectiva](https://miro.com/app/board/uXjVNW291A0=/?share_link_id=257192792883)
 
 
 ## Sprint 1
-- [Tablero de trabajo - Sprint 1](https://github.com/users/fanpay/projects/4/views/1)
-- [Distribución de actividades - Sprint 1](https://github.com/fanpay/vynils_mobile/milestone/2)
+- [Tablero de trabajo](https://github.com/users/fanpay/projects/4/views/1)
+- [Distribución de actividades](https://github.com/fanpay/vynils_mobile/milestone/2)
 - [Reuniones](Reuniones)
 - Retrospectiva S1
 
