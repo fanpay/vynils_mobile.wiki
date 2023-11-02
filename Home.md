@@ -15,7 +15,7 @@
 - [Tablero de trabajo](https://github.com/users/fanpay/projects/4/views/1)
 - [Distribución de actividades](https://github.com/fanpay/vynils_mobile/milestone/2)
 - [Reuniones](Reuniones#sprint-1)
-- Arquitectura
+- [Arquitectura del sistema](Arquitectura-del-sistema)
 - Estrategia de pruebas
 - Resultados de pruebas
 - APK
