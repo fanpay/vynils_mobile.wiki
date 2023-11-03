@@ -16,7 +16,7 @@
 - [Distribución de actividades](https://github.com/fanpay/vynils_mobile/milestone/2)
 - [Reuniones](Reuniones#sprint-1)
 - [Arquitectura del sistema](Arquitectura-del-sistema)
-- Estrategia de pruebas
+- [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/s_mascareno_uniandes_edu_co/EW6fAu7VyYRErg10pXI5hukBD5TL3Vp28aFSIZCXPOPY_A?e=lc7dk4)
 - Resultados de pruebas
 - APK
 - Retrospectiva S1
