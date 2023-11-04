@@ -1,6 +1,6 @@
 # Pruebas con Espresso 
 
-## HU01-Consultar catalogo albumes
+## ESCENARIO 3 - HU01-Consultar catalogo albumes
 
 ### Pruebas realizadas:
 
