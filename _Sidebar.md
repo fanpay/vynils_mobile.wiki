@@ -16,7 +16,7 @@
 - [Distribución de actividades](https://github.com/fanpay/vynils_mobile/milestone/2)
 - [Reuniones](Reuniones#sprint-1)
 - [Arquitectura del sistema](Arquitectura-del-sistema)
-- [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/s_mascareno_uniandes_edu_co/EW6fAu7VyYRErg10pXI5hukBD5TL3Vp28aFSIZCXPOPY_A?e=lc7dk4)
+- [Estrategia de pruebas](https://github.com/fanpay/vynils_mobile/files/13257460/estrategia-pruebas-P2.pdf)
 - [Pruebas manuales](resultado-pruebas)
 - [Pruebas Automatizadas](PruebasEspresso)
 - [Código release v1.0.0](https://github.com/fanpay/vynils_mobile/tree/v1.0.0)
