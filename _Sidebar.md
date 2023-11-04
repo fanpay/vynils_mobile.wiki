@@ -19,7 +19,7 @@
 - [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/s_mascareno_uniandes_edu_co/EW6fAu7VyYRErg10pXI5hukBD5TL3Vp28aFSIZCXPOPY_A?e=lc7dk4)
 - [Pruebas manuales](resultado-pruebas)
 - [Pruebas Automatizadas](PruebasEspresso)
-- APK
+- [Enlace directo APK](https://uniandes-my.sharepoint.com/:u:/g/personal/s_mascareno_uniandes_edu_co/EZCnY8VKN3JEgIXjqnT6rjMBbVOF1iJB8L6R9MeZGHhGmg?e=TgUTcl)
 - Retrospectiva S1
 
 ## Sprint 2
