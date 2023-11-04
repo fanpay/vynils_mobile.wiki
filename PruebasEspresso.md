@@ -34,10 +34,48 @@ Ahora, veremos el vídeo:
 
 ### Dispositivo Pixel 2 API 28
 
+A continuación vemos que las pruebas pasaron de forma exitosa:
+
 <img width="1512" alt="E83D2108-4318-4392-9860-FB63770C355C" src="https://github.com/fanpay/vynils_mobile/assets/105640955/31cf83fa-cee5-470f-b412-f8e3c266bfdb">
 
 Ahora, veremos el vídeo:
 
 [Pixel2API28.webm](https://github.com/fanpay/vynils_mobile/assets/105640955/6d30bb82-2d64-4a39-9a3a-9c30e390762b)
+
+
+#Escenario 4
+
+### Dispositivo Pixel 2 API 33
+
+A continuación vemos que las pruebas pasaron de forma exitosa:
+
+<img width="1504" alt="image" src="https://github.com/fanpay/vynils_mobile/assets/105640955/ee1aa6f7-52cf-4219-850e-efbf63dbdb2b">
+
+Ahora, veremos el vídeo:
+
+[pixel2api33e2.webm](https://github.com/fanpay/vynils_mobile/assets/105640955/cd563032-bebc-48b8-95d8-dd6922f5cf31)
+
+
+### Dispositivo Galaxy Nexus API 22
+
+A continuación vemos que las pruebas pasaron de forma exitosa:
+
+<img width="1510" alt="image" src="https://github.com/fanpay/vynils_mobile/assets/105640955/2f58da4b-9daf-4d7c-9de5-228036fac1d8">
+
+Ahora, veremos el vídeo:
+
+[galaxynexuse2.webm](https://github.com/fanpay/vynils_mobile/assets/105640955/8b895621-aa96-491f-bc88-f7ffcb480c9c)
+
+
+### Dispositivo Pixel 2 API 28
+
+A continuación vemos que las pruebas pasaron de forma exitosa:
+
+<img width="1512" alt="image" src="https://github.com/fanpay/vynils_mobile/assets/105640955/9118fd01-972f-4e17-ab02-07a91f4f8148">
+
+Ahora, veremos el vídeo:
+
+[pixel2api28e2.webm](https://github.com/fanpay/vynils_mobile/assets/105640955/6d780007-98b9-4b23-9979-31f487f99dce)
+
 
 
