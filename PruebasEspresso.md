@@ -43,7 +43,18 @@ Ahora, veremos el vídeo:
 [Pixel2API28.webm](https://github.com/fanpay/vynils_mobile/assets/105640955/6d30bb82-2d64-4a39-9a3a-9c30e390762b)
 
 
-#Escenario 4
+## ESCENARIO 4 - HU02-Consultar detalle álbum
+
+## Pruebas Realizadas
+
+- Se verificó que al abrir la aplicación, la vista inicial lleva a la pantalla de "Álbumes" al hacer clic en el ícono de "Álbumes" en la barra de navegación inferior.
+
+- Se verificó que la primera imagen en la lista de álbumes se muestra correctamente en la pantalla. Se desplaza la pantalla hasta la primera imagen y se verifica que esté visible.
+
+- Se verificó que el primer texto en la lista de álbumes se muestra correctamente en la pantalla. Se desplaza hasta el primer texto y se verifica que esté visible. Luego, se verifica que el texto sea "Buscando América".
+
+- Se verificó que el primer elemento de separación entre los álbumes se muestra en la pantalla. Se desplaza hasta el primer elemento de separación y se verifica que esté visible.
+
 
 ### Dispositivo Pixel 2 API 33
 
