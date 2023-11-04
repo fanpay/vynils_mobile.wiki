@@ -17,7 +17,7 @@
 - [Reuniones](Reuniones#sprint-1)
 - [Arquitectura del sistema](Arquitectura-del-sistema)
 - [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/s_mascareno_uniandes_edu_co/EW6fAu7VyYRErg10pXI5hukBD5TL3Vp28aFSIZCXPOPY_A?e=lc7dk4)
-- [Pruebas manuales](Pruebas-manuales)
+- [Pruebas manuales](resultado-pruebas)
 - [Pruebas Automatizadas](PruebasEspresso)
 - APK
 - Retrospectiva S1
