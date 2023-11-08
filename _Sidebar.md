@@ -12,7 +12,7 @@
 
 
 ## Sprint 1
-- [Tablero de trabajo](https://github.com/users/fanpay/projects/4/views/1)
+- [Tablero de trabajo](https://github.com/users/fanpay/projects/4/views/4)
 - [Distribución de actividades](https://github.com/fanpay/vynils_mobile/milestone/2)
 - [Reuniones](Reuniones#sprint-1)
 - [Arquitectura del sistema](Arquitectura-del-sistema)
