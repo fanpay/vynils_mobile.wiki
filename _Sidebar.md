@@ -24,5 +24,14 @@
 - [Retrospectiva S1](https://miro.com/app/board/uXjVNW291A0=/?share_link_id=159969262026)
 
 ## Sprint 2
+- [Tablero de trabajo](https://github.com/users/fanpay/projects/4/views/4)
+- [Distribución de actividades](https://github.com/fanpay/vynils_mobile/milestone/3)
+- [Reuniones](Reuniones#sprint-2)
+- [Arquitectura del sistema](Arquitectura-del-sistema-sp2)
+- Estrategia de pruebas
+- Pruebas manuales
+- Pruebas Automatizadas
+- Código release v1.1.0
+- Retrospectiva S2
 
 ## Sprint 3
