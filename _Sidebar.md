@@ -21,7 +21,7 @@
 - [Pruebas Automatizadas](PruebasEspresso)
 - [Código release v1.0.0](https://github.com/fanpay/vynils_mobile/tree/v1.0.0)
 - [Enlace directo APK](https://uniandes-my.sharepoint.com/:u:/g/personal/s_mascareno_uniandes_edu_co/EZCnY8VKN3JEgIXjqnT6rjMBbVOF1iJB8L6R9MeZGHhGmg?e=TgUTcl)
-- Retrospectiva S1
+- [Retrospectiva S1](https://miro.com/app/board/uXjVNW291A0=/?share_link_id=159969262026)
 
 ## Sprint 2
 
