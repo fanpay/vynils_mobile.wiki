@@ -13,3 +13,11 @@
 
 * Semana 4
   - [Reunión 2](https://uniandes-my.sharepoint.com/:v:/g/personal/f_payan_uniandes_edu_co/ERkjkOrJCQhElLzfaRdgBT0By44OqqQj1i0J403T1GiUjg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=OEg4sB)
+
+## SPRINT 2
+
+* Semana 5
+  - Reunión 1
+
+* Semana 6
+  - Reunión 2
