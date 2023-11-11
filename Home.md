@@ -29,6 +29,7 @@
 - [Distribución de actividades](https://github.com/fanpay/vynils_mobile/milestone/3)
 - [Reuniones](Reuniones#sprint-2)
 - [Arquitectura del sistema](Arquitectura-del-sistema-sp2)
+- Micro-optimizaciones realizadas
 - Estrategia de pruebas
 - Pruebas manuales
 - Pruebas Automatizadas
