@@ -25,6 +25,7 @@
 
 ## Sprint 2
 - [Tablero de trabajo](https://github.com/users/fanpay/projects/4/views/4)
+- [Reflexiones sprint anterior](reflexiones-sp1)
 - [Burndown chart](https://miro.com/app/board/uXjVNR6VHUU=/?share_link_id=816855321826)
 - [Distribución de actividades](https://github.com/fanpay/vynils_mobile/milestone/3)
 - [Reuniones](Reuniones#sprint-2)
