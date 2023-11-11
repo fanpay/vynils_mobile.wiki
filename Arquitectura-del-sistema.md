@@ -36,13 +36,13 @@ Track | Pista musical del álbum
 
 ***
 
-### Modelo de componentes (En construcción)
+### Modelo de componentes
 
 <img width="442" alt="image" src="https://github.com/fanpay/vynils_mobile/assets/1879188/91b38e72-c628-42e9-a6c9-171f939fe61a">
 
 ***
 
-### Diagrama de paquetes (En construcción)
+### Diagrama de paquetes
 
 <img width="442" alt="image" src="https://github.com/fanpay/vynils_mobile/assets/1879188/0304a1c8-46ec-4c6b-97c6-5758e4c73e0d">
 
