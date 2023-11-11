@@ -28,7 +28,7 @@
 - [Burndown chart](https://miro.com/app/board/uXjVNR6VHUU=/?share_link_id=816855321826)
 - [Distribución de actividades](https://github.com/fanpay/vynils_mobile/milestone/3)
 - [Reuniones](Reuniones#sprint-2)
-- [Arquitectura del sistema](Arquitectura-del-sistema-sp2)
+- [Arquitectura del sistema](Arquitectura-del-sistema-‐-Sprint-%232)
 - Micro-optimizaciones realizadas
 - Estrategia de pruebas
 - Pruebas manuales
