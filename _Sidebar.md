@@ -32,7 +32,7 @@
 - [Arquitectura del sistema](Arquitectura-del-sistema-‐-Sprint-%232)
 - [Micro-optimizaciones y rendimiento](rendimiento)
 - Estrategia de pruebas
-- Pruebas manuales
+- [Pruebas manuales](Pruebas#Manuales#Sprint#2)
 - Pruebas Automatizadas
 - Código release v1.1.0
 - Retrospectiva S2
