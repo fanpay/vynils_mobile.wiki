@@ -33,7 +33,7 @@
 - [Micro-optimizaciones y rendimiento](rendimiento)
 - Estrategia de pruebas
 - [Pruebas manuales](Pruebas-Manuales-Sprint-2)
-- Pruebas Automatizadas
+- [Pruebas Automatizadas](Pruebas-Automatizadas-Sprint-2)
 - Código release v1.1.0
 - Retrospectiva S2
 
