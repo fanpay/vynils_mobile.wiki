@@ -1,5 +1,25 @@
 # Pruebas con Espresso 
 
+## ESCENARIO 9 - HU03-Consultar catalogo de artistas
+
+### Acciones a realizar:
+* Abrir la aplicación. 
+* Navegar a la sección de artistas 
+* Desplazar hasta la primera imagen. 
+* Desplazar hasta el primer texto. 
+* Verificar que el texto sea "Rubén Blades Bellido de Luna" 
+* Desplazar hasta el primer elemento de separación.  
+
+### Resultados esperados
+* La vista inicial muestra la pantalla de "Artistas." 
+* La primera imagen del artista se muestra en pantalla. 
+* El primer texto del artista se muestra en pantalla. 
+* El texto en la posición 0 es "Rubén Blades Bellido de Luna " 
+* El primer elemento de separación se muestra en pantalla. 
+
+### Enlace al video
+[Link](https://uniandes-my.sharepoint.com/:v:/g/personal/s_mascareno_uniandes_edu_co/EXp23ZRVt-xGmvInQRAdOyEBpCb-sryWZMD78-UkeB8RMA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=TfD1UK)
+
 ## ESCENARIO 11 - HU05-Consultar catalogo de coleccionistas
 
 ### Acciones a realizar:
@@ -21,3 +41,4 @@
 
 ### Enlace al video
 [Link](https://uniandes-my.sharepoint.com/:v:/g/personal/s_mascareno_uniandes_edu_co/EVK-WdhxezlAszQi3fQ2174BlbKKO65-8L1zu4UCL6xisA)
+
