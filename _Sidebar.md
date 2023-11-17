@@ -31,7 +31,7 @@
 - [Reuniones](Reuniones#sprint-2)
 - [Arquitectura del sistema](Arquitectura-del-sistema-‐-Sprint-%232)
 - [Micro-optimizaciones y rendimiento](rendimiento)
-- Estrategia de pruebas
+- [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/s_mascareno_uniandes_edu_co/ESLprxZnJ5pOlmK0SsobqaIB62mvm6kAqZ7HBYUUv_UnQg?e=9DvTQI)
 - [Pruebas manuales](Pruebas-Manuales-Sprint-2)
 - [Pruebas Automatizadas](Pruebas-Automatizadas-Sprint-2)
 - Código release v1.1.0
