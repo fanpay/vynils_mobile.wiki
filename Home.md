@@ -36,7 +36,7 @@
 - [Pruebas Automatizadas](Pruebas-Automatizadas-Sprint-2)
 - [Pruebas Firebase](Pruebas-Firebase-Sprint-2)
 - [Reporte Perfilamiento :warning: :construction:](Reporte-Perfilamiento)
-- Código release v1.1.0
-- Retrospectiva S2
+- Código release v1.1.0 :warning: :construction:
+- Retrospectiva S2 :warning: :construction:
 
 ## Sprint 3
