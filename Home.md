@@ -35,7 +35,7 @@
 - [Pruebas manuales](Pruebas-Manuales-Sprint-2)
 - [Pruebas Automatizadas](Pruebas-Automatizadas-Sprint-2)
 - [Pruebas Firebase](Pruebas-Firebase-Sprint-2)
-- [Reporte Perfilamiento](Reporte-Perfilamiento)
+- [Reporte Perfilamiento :warning: :construction:](Reporte-Perfilamiento)
 - Código release v1.1.0
 - Retrospectiva S2
 
