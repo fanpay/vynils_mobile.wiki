@@ -36,22 +36,26 @@ Track | Pista musical del álbum
 
 ***
 
-### Modelo de componentes (EN CONSTRUCCIÓN)
+### Modelo de componentes
 
-<img width="442" alt="image" src="https://github.com/fanpay/vynils_mobile/assets/1879188/91b38e72-c628-42e9-a6c9-171f939fe61a">
+![diagramas-Componentes drawio](https://github.com/fanpay/vynils_mobile/assets/1879188/d65d9970-13d5-484c-85b1-42d51c3e049a)
 
 ***
 
-### Diagrama de paquetes (EN CONSTRUCCIÓN)
+### Diagrama de paquetes
 
-<img width="442" alt="image" src="https://github.com/fanpay/vynils_mobile/assets/1879188/0304a1c8-46ec-4c6b-97c6-5758e4c73e0d">
-
+![diagramas-Paquetes drawio](https://github.com/fanpay/vynils_mobile/assets/1879188/a66ae390-189e-4bac-adbd-90f9bcd746fb)
 
 ***
 
 ### Modelo GUI
 
 * [Wireframe de navegación](https://www.figma.com/proto/Tm6AoZp1eo7ANAPbX4bOBr/Apps-Mobil-Prototipo-Navegable?type=design&node-id=1-3&t=esrOBIALum8A5PiF-1&scaling=scale-down&page-id=0%3A1&mode=design)
+
+* Diagrama GUI
+
+![image](https://github.com/fanpay/vynils_mobile/assets/1879188/230c88d9-86bc-47b1-9794-7c5a0a2f7dd1)
+
 
 
 ***
