@@ -35,7 +35,7 @@
 - [Pruebas manuales](Pruebas-Manuales-Sprint-2)
 - [Pruebas Automatizadas](Pruebas-Automatizadas-Sprint-2)
 - [Pruebas Firebase](Pruebas-Firebase-Sprint-2):heavy_plus_sign:
-- [Reporte Perfilamiento :warning: :construction:](Reporte-Perfilamiento)
+- [Reporte Perfilamiento](Reporte-Perfilamiento):warning: :construction:
 - Código release v1.1.0 :warning: :construction:
 - Retrospectiva S2 :warning: :construction:
 
