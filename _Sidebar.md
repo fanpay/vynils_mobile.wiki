@@ -31,7 +31,7 @@
 - [Reuniones](Reuniones#sprint-2)
 - [Arquitectura del sistema](Arquitectura-del-sistema-‐-Sprint-%232)
 - [Micro-optimizaciones y rendimiento](rendimiento)
-- [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/s_mascareno_uniandes_edu_co/ESLprxZnJ5pOlmK0SsobqaIB62mvm6kAqZ7HBYUUv_UnQg?e=9DvTQI)
+- [Estrategia de pruebas](https://github.com/fanpay/vynils_mobile/files/13406145/estrategia-pruebas-sprint2.pdf)
 - [Pruebas manuales](Pruebas-Manuales-Sprint-2)
 - [Pruebas Automatizadas](Pruebas-Automatizadas-Sprint-2)
 - [Pruebas Firebase](Pruebas-Firebase-Sprint-2):heavy_plus_sign:
@@ -39,6 +39,7 @@
 - [Reporte de Perfilamiento en dispositivos físicos](https://github.com/fanpay/vynils_mobile/files/13406099/OPTIMIZACION.DE.LA.APLICACION.pdf)
 - [Código release -> v1.1.1](https://github.com/fanpay/vynils_mobile/tree/v1.1.1)
 - Retrospectiva S2 :warning: :construction:
+
 
 
 ## Sprint 3
