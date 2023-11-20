@@ -19,7 +19,7 @@
 - [Estrategia de pruebas](https://github.com/fanpay/vynils_mobile/files/13257460/estrategia-pruebas-P2.pdf)
 - [Pruebas manuales](resultado-pruebas)
 - [Pruebas Automatizadas](PruebasEspresso)
-- [Código release v1.0.0](https://github.com/fanpay/vynils_mobile/tree/v1.0.0)
+- [Código release -> v1.0.0](https://github.com/fanpay/vynils_mobile/tree/v1.0.0)
 - [Enlace directo APK](https://uniandes-my.sharepoint.com/:u:/g/personal/s_mascareno_uniandes_edu_co/EZCnY8VKN3JEgIXjqnT6rjMBbVOF1iJB8L6R9MeZGHhGmg?e=TgUTcl)
 - [Retrospectiva S1](https://miro.com/app/board/uXjVNW291A0=/?share_link_id=159969262026)
 
@@ -36,7 +36,7 @@
 - [Pruebas Automatizadas](Pruebas-Automatizadas-Sprint-2)
 - [Pruebas Firebase](Pruebas-Firebase-Sprint-2):heavy_plus_sign:
 - [Reporte Perfilamiento](Reporte-Perfilamiento)
-- [Código release v1.1.1]](https://github.com/fanpay/vynils_mobile/tree/v1.1.1)
+- [Código release -> v1.1.1](https://github.com/fanpay/vynils_mobile/tree/v1.1.1)
 - Retrospectiva S2 :warning: :construction:
 
 ## Sprint 3
