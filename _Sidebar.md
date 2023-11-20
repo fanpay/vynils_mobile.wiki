@@ -36,7 +36,7 @@
 - [Pruebas Automatizadas](Pruebas-Automatizadas-Sprint-2)
 - [Pruebas Firebase](Pruebas-Firebase-Sprint-2):heavy_plus_sign:
 - [Reporte Perfilamiento](Reporte-Perfilamiento)
-- Código release v1.1.0 :warning: :construction:
+- [Código release -> v1.1.1](https://github.com/fanpay/vynils_mobile/tree/v1.1.1)
 - Retrospectiva S2 :warning: :construction:
 
 ## Sprint 3
