@@ -44,18 +44,17 @@
 
 ## Sprint 3
 - [Tablero de trabajo](https://github.com/users/fanpay/projects/4/views/4)
-- Gráfica y reflexión velocidad Sprint 2 :warning: :construction:
-- Arquitectura del sistema :warning: :construction:
-- Estrategia de pruebas :warning: :construction:
-- Enlace directo APK :warning: :construction:
-- Código release :warning: :construction:
-- Reunión semana 6 :warning: :construction:
-- Retrospectiva :warning: :construction:
-- Micro-optimizaciones y rendimiento :warning: :construction:
-- Buenas prácticas utilizadas :warning: :construction:
-- Reporte de perfilamiento :warning: :construction:
-- Reporte del análisis de accesibilidad de la app :warning: :construction:
-- Pruebas manuales :warning: :construction:
-- Pruebas Automatizadas :warning: :construction:
-- Retrospectiva S3 :warning: :construction:
-
+- Gráfica y reflexión velocidad Sprint 2 :construction:
+- Arquitectura del sistema :construction:
+- Estrategia de pruebas :construction:
+- Enlace directo APK :construction:
+- Código release :construction:
+- Reunión semana 6 :construction:
+- Retrospectiva :construction:
+- Micro-optimizaciones y rendimiento :construction:
+- Buenas prácticas utilizadas :construction:
+- Reporte de perfilamiento :construction:
+- Reporte del análisis de accesibilidad de la app :construction:
+- Pruebas manuales :construction:
+- Pruebas Automatizadas :construction:
+- Retrospectiva S3 :construction:
