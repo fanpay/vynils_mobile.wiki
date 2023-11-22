@@ -40,7 +40,6 @@
 - [Código release -> v1.1.1](https://github.com/fanpay/vynils_mobile/tree/v1.1.1)
 - [Retrospectiva S2](https://miro.com/app/board/uXjVNW291A0=/?share_link_id=159969262026)
 
-## Sprint 3
 
 ## Sprint 3
 - [Tablero de trabajo](https://github.com/users/fanpay/projects/4/views/4)
