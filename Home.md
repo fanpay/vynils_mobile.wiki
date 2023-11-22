@@ -43,13 +43,14 @@
 
 ## Sprint 3
 - [Tablero de trabajo](https://github.com/users/fanpay/projects/4/views/4)
-- Gráfica y reflexión velocidad Sprint 2 :construction:
+- [Reflexiones sprint anterior](Reflexiones-Sprint-Anterior-2):construction:
+- [Burndown chart](https://miro.com/app/board/uXjVNR6VHUU=/?share_link_id=816855321826)
+- [Distribución de actividades](https://github.com/fanpay/vynils_mobile/milestone/4)
+- [Reuniones](Reuniones#sprint-3)
 - Arquitectura del sistema :construction:
 - Estrategia de pruebas :construction:
 - Enlace directo APK :construction:
 - Código release :construction:
-- Reunión semana 6 :construction:
-- Retrospectiva :construction:
 - Micro-optimizaciones y rendimiento :construction:
 - Buenas prácticas utilizadas :construction:
 - Reporte de perfilamiento :construction:
@@ -57,10 +58,3 @@
 - Pruebas manuales :construction:
 - Pruebas Automatizadas :construction:
 - Retrospectiva S3 :construction:
-
-
---------
-- [Reflexiones sprint anterior](Reflexiones-Sprint-Anterior-2)
-- [Burndown chart](https://miro.com/app/board/uXjVNR6VHUU=/?share_link_id=816855321826)
-- [Distribución de actividades](https://github.com/fanpay/vynils_mobile/milestone/4)
-- [Reuniones](Reuniones#sprint-3)
