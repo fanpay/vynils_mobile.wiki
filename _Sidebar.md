@@ -36,9 +36,9 @@
 - [Pruebas Automatizadas](Pruebas-Automatizadas-Sprint-2)
 - [Pruebas Firebase](Pruebas-Firebase-Sprint-2):heavy_plus_sign:
 - [Reporte Perfilamiento usando emulador](Reporte-Perfilamiento)
-- [Reporte de Perfilamiento en dispositivos físicos](https://github.com/fanpay/vynils_mobile/files/13406099/OPTIMIZACION.DE.LA.APLICACION.pdf)
+- [Reporte Perfilamiento en dispositivos físicos](https://github.com/fanpay/vynils_mobile/files/13406099/OPTIMIZACION.DE.LA.APLICACION.pdf)
 - [Código release -> v1.1.1](https://github.com/fanpay/vynils_mobile/tree/v1.1.1)
-- Retrospectiva S2 :warning: :construction:
+- [Retrospectiva S2](https://miro.com/app/board/uXjVNW291A0=/?share_link_id=159969262026)
 
 
 
