@@ -44,7 +44,7 @@
 
 ## Sprint 3
 - [Tablero de trabajo](https://github.com/users/fanpay/projects/4/views/4)
-- [Reflexiones sprint anterior](Reflexiones-Sprint-Anterior-2):construction:
+- [Reflexiones sprint anterior](Reflexiones-Sprint-2)
 - [Burndown chart](https://miro.com/app/board/uXjVNR6VHUU=/?share_link_id=816855321826)
 - [Distribución de actividades](https://github.com/fanpay/vynils_mobile/milestone/4)
 - [Reuniones](Reuniones#sprint-3)
