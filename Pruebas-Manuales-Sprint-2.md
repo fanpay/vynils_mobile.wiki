@@ -50,3 +50,19 @@ No se encontraron issues en esta prueba
 
 ### Issues Encontrados
 No se encontraron issues en esta prueba
+
+## Escenario 8
+
+### Acciones a realizar en la prueba
+* Navegación aleatoria entre las funcionalidades implementadas hasta el segundo sprint.
+* (Listado de álbum, artistas y coleccionistas, detalle de álbum y artista)
+
+### Resultados esperado
+* La barra de navegación se mantiene coherente con lo que se está mostrando en pantalla
+* El título del fragmento coincide con el contenido siendo desplegado.
+
+### Enlace al Video
+[Link](https://uniandes-my.sharepoint.com/:v:/g/personal/s_mascareno_uniandes_edu_co/EQeHinKGzNZKlsqHXcb295wBMztEQ3kFvuHAk-8Fs9-d_w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=35QSGt)
+
+### Issues Encontrados
+No se encontraron issues en esta prueba
