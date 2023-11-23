@@ -16,6 +16,23 @@
 ### Issues Encontrados
 [Issue](https://github.com/fanpay/vynils_mobile/issues/61)
 
+## Escenario 6
+
+### Acciones a realizar en la prueba
+* Seleccionar un artista para ver su detalle
+* Regresar al listado de artistas
+* 5 iteraciones de lo anterior
+
+### Resultados esperado
+* El detalle contiene el nombre, imagen, descripción, y fecha de nacimiento del artista seleccionado.
+* La vista del detalle tiene una flecha para regresar a la vista anterior.
+
+### Enlace al Video
+[Link](https://uniandes-my.sharepoint.com/:v:/g/personal/s_mascareno_uniandes_edu_co/EQbYitxG8D1OmKsnoZRMul0BVbZ_1PHyo9_XwwQ2LXLjFg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=Mehsl2)
+
+### Issues Encontrados
+No se encontraron issues en esta prueba
+
 ## Escenario 7
 
 ### Acciones a realizar en la prueba
