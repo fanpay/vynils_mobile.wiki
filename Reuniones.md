@@ -25,6 +25,7 @@
 ## SPRINT 3
 
 * Semana 7
-  - Reunión 1
+  - [Reunión 1](https://uniandes-my.sharepoint.com/:v:/g/personal/f_payan_uniandes_edu_co/ESL4Hf3goAVLvBt6ODW2XSQB0EpmiGHBegpDmJD5lx8urw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=icOjwB)
+
 * Semana 8
   - Reunión 2
