@@ -20,6 +20,22 @@
 ### Enlace al video
 [Link](https://uniandes-my.sharepoint.com/:v:/g/personal/s_mascareno_uniandes_edu_co/EXp23ZRVt-xGmvInQRAdOyEBpCb-sryWZMD78-UkeB8RMA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=TfD1UK)
 
+## ESCENARIO 10 - HU04-Consultar detalle de un artista
+
+### Acciones a realizar:
+* Crear un artista de prueba.
+* Crear un fragmento de detalle de artista y enviarle el artista por parámetro.
+* Verificar que el fragmento del detalle muestra el nombre, imagen, descripción, fecha de nacimiento del artista.
+
+### Resultados esperados
+* El nombre del artista mostrado coincide con el del artista mandado por parámetro.
+* La imagen del artista mostrado coincide con el del artista mandado por parámetro.
+* La descripción del artista mostrado coincide con el del artista mandado por parámetro.
+* La fecha de nacimiento del artista mostrado coincide con el del artista mandado por parámetro.
+
+### Enlace al video
+[Link](https://uniandes-my.sharepoint.com/:v:/g/personal/s_mascareno_uniandes_edu_co/EZqygkRBnGtOnIPE4C_nnqwB3C5MtwiG3dCv1frbFU6Qpw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=TGBoVR)
+
 ## ESCENARIO 11 - HU05-Consultar catalogo de coleccionistas
 
 ### Acciones a realizar:
