@@ -31,7 +31,7 @@
 - [Reuniones](Reuniones#sprint-2)
 - [Arquitectura del sistema](Arquitectura-del-sistema-‐-Sprint-%232)
 - [Micro-optimizaciones y rendimiento](rendimiento)
-- [Estrategia de pruebas](https://github.com/fanpay/vynils_mobile/files/13406145/estrategia-pruebas-sprint2.pdf)
+- [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/s_mascareno_uniandes_edu_co/EdjfmUHc_DdJsnsDenTyxZcBdeQvqH2RYB13hS18lkR-ZQ?e=U9mira)
 - [Pruebas manuales](Pruebas-Manuales-Sprint-2)
 - [Pruebas Automatizadas](Pruebas-Automatizadas-Sprint-2)
 - [Pruebas Firebase](Pruebas-Firebase-Sprint-2):heavy_plus_sign:
