@@ -52,7 +52,7 @@ No se encontraron Issues
 * El comentario ha sido añadido en el modelo de datos para el álbum seleccionado
 
 ### Enlace al Video
-[Link]()
+Link
 
 ### Issues Encontrados
 No se encontraron Issues
