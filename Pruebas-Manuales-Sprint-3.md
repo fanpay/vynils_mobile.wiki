@@ -37,3 +37,23 @@ No se encontraron Issues
 
 ### Issues Encontrados
 No se encontraron Issues
+
+***
+
+## Escenario 14
+
+### Acciones a realizar en la prueba
+* Navegar al detalle de un álbum.
+* Seleccionar la opción para agregar un comentario
+* Escribir un comentario
+
+### Resultados esperado
+* Toast es mostrado al usuario para indicar si la acción tuvo éxito o no.
+* El comentario ha sido añadido en el modelo de datos para el álbum seleccionado
+
+### Enlace al Video
+[Link]()
+
+### Issues Encontrados
+No se encontraron Issues
+
