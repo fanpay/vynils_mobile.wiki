@@ -41,7 +41,6 @@
 - [Retrospectiva S2](https://miro.com/app/board/uXjVNW291A0=/?share_link_id=159969262026)
 
 
-
 ## Sprint 3
 - [Tablero de trabajo](https://github.com/users/fanpay/projects/4/views/4)
 - [Reflexiones sprint anterior](Reflexiones-Sprint-2)
@@ -49,13 +48,13 @@
 - [Distribución de actividades](https://github.com/fanpay/vynils_mobile/milestone/4)
 - [Reuniones](Reuniones#sprint-3)
 - [Arquitectura del sistema](Arquitectura-del-sistema-‐-Sprint-%233)
-- Estrategia de pruebas :construction:
-- Enlace directo APK :construction:
-- Código release :construction:
 - Micro-optimizaciones y rendimiento :construction:
-- Buenas prácticas utilizadas :construction:
-- Reporte de perfilamiento :construction:
-- Reporte del análisis de accesibilidad de la app :construction:
+- Estrategia de pruebas :construction:
 - Pruebas manuales :construction:
 - Pruebas Automatizadas :construction:
+- Reporte de perfilamiento :construction:
+- Reporte del análisis de accesibilidad de la app :construction:
+- Buenas prácticas utilizadas :construction:
+- Enlace directo APK :construction:
+- Código release :construction:
 - Retrospectiva S3 :construction:
