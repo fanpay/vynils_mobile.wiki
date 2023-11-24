@@ -48,13 +48,13 @@
 - [Distribución de actividades](https://github.com/fanpay/vynils_mobile/milestone/4)
 - [Reuniones](Reuniones#sprint-3)
 - [Arquitectura del sistema](Arquitectura-del-sistema-‐-Sprint-%233)
-- Estrategia de pruebas :construction:
-- Enlace directo APK :construction:
-- Código release :construction:
 - Micro-optimizaciones y rendimiento :construction:
-- Buenas prácticas utilizadas :construction:
-- Reporte de perfilamiento :construction:
-- Reporte del análisis de accesibilidad de la app :construction:
+- Estrategia de pruebas :construction:
 - Pruebas manuales :construction:
 - Pruebas Automatizadas :construction:
+- Reporte de perfilamiento :construction:
+- Reporte del análisis de accesibilidad de la app :construction:
+- Buenas prácticas utilizadas :construction:
+- Enlace directo APK :construction:
+- Código release :construction:
 - Retrospectiva S3 :construction:
