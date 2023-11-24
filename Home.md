@@ -50,7 +50,7 @@
 - [Arquitectura del sistema](Arquitectura-del-sistema-‐-Sprint-%233)
 - Micro-optimizaciones y rendimiento :construction:
 - Estrategia de pruebas :construction:
-- Pruebas manuales :construction:
+- [Pruebas manuales](Pruebas-Manuales-Sprint-3) :construction:
 - Pruebas Automatizadas :construction:
 - Reporte de perfilamiento :construction:
 - [Reporte del análisis de accesibilidad de la app](Reporte-Accesibilidad) :construction:
