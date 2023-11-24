@@ -1,4 +1,4 @@
-## Escenario 12
+## Escenario 12 - HU06-Consultar detalle de un coleccionista
 
 ### Acciones a realizar en la prueba
 * Seleccionar un coleccionista para ver su detalle 
@@ -17,7 +17,7 @@ No se encontraron Issues
 
 ***
 
-## Escenario 13
+## Escenario 13 - HU07-Crear un álbum
 
 ### Acciones a realizar en la prueba
 * Seleccionar la opción para añadir un albúm
@@ -40,7 +40,7 @@ No se encontraron Issues
 
 ***
 
-## Escenario 14
+## Escenario 14 - HU08-Comentar un Álbum
 
 ### Acciones a realizar en la prueba
 * Navegar al detalle de un álbum.
