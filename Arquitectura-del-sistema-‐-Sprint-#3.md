@@ -2,7 +2,7 @@
 
 ### Diagrama de contexto
 
-<img width="742" height="250" alt="image" src="https://github.com/fanpay/vynils_mobile/assets/1879188/cc1454ef-5967-4980-a6fd-e461cf3d29a0">
+<img width="642" height="550" alt="image" src="https://github.com/fanpay/vynils_mobile/assets/1879188/229dd6b1-94c2-49df-93c0-652fb9e8ad6b">
 
 ***
 
