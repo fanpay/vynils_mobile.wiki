@@ -38,6 +38,7 @@
 - [Reporte Perfilamiento usando emulador](Reporte-Perfilamiento)
 - [Reporte Perfilamiento en dispositivos físicos](https://github.com/fanpay/vynils_mobile/files/13406099/OPTIMIZACION.DE.LA.APLICACION.pdf)
 - [Código release -> v1.1.1](https://github.com/fanpay/vynils_mobile/tree/v1.1.1)
+- [Enlace directo APK](https://uniandes-my.sharepoint.com/:u:/g/personal/s_mascareno_uniandes_edu_co/EfqFKl-FAmdBsmOJReq5iyMBHjcFXk840NbqWDzYt4AV4A?e=vbsUZg)
 - [Retrospectiva S2](https://miro.com/app/board/uXjVNW291A0=/?share_link_id=159969262026)
 
 
