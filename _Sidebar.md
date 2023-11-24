@@ -31,13 +31,14 @@
 - [Reuniones](Reuniones#sprint-2)
 - [Arquitectura del sistema](Arquitectura-del-sistema-‐-Sprint-%232)
 - [Micro-optimizaciones y rendimiento](rendimiento)
-- [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/s_mascareno_uniandes_edu_co/EdjfmUHc_DdJsnsDenTyxZcBdeQvqH2RYB13hS18lkR-ZQ?e=U9mira)
+- [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/s_mascareno_uniandes_edu_co/ESLprxZnJ5pOlmK0SsobqaIB62mvm6kAqZ7HBYUUv_UnQg?e=9DvTQI)
 - [Pruebas manuales](Pruebas-Manuales-Sprint-2)
 - [Pruebas Automatizadas](Pruebas-Automatizadas-Sprint-2)
 - [Pruebas Firebase](Pruebas-Firebase-Sprint-2):heavy_plus_sign:
 - [Reporte Perfilamiento usando emulador](Reporte-Perfilamiento)
 - [Reporte Perfilamiento en dispositivos físicos](https://github.com/fanpay/vynils_mobile/files/13406099/OPTIMIZACION.DE.LA.APLICACION.pdf)
 - [Código release -> v1.1.1](https://github.com/fanpay/vynils_mobile/tree/v1.1.1)
+- [Enlace directo APK](https://uniandes-my.sharepoint.com/:u:/g/personal/s_mascareno_uniandes_edu_co/EfqFKl-FAmdBsmOJReq5iyMBHjcFXk840NbqWDzYt4AV4A?e=vbsUZg)
 - [Retrospectiva S2](https://miro.com/app/board/uXjVNW291A0=/?share_link_id=159969262026)
 
 
@@ -53,8 +54,6 @@
 - [Pruebas manuales](Pruebas-Manuales-Sprint-3) :construction:
 - [Pruebas Automatizadas](Pruebas-Automatizadas-Sprint-3) :construction:
 - Reporte de perfilamiento :construction:
-- [Reporte del análisis de accesibilidad de la app](Reporte-Accesibilidad) :construction:
-- Buenas prácticas utilizadas :construction:
+- [Reporte del análisis de accesibilidad de la app](Reporte-Accesibilidad)
 - Enlace directo APK :construction:
 - Código release :construction:
-- Retrospectiva S3 :construction:
