@@ -51,7 +51,7 @@
 - Micro-optimizaciones y rendimiento :construction:
 - Estrategia de pruebas :construction:
 - [Pruebas manuales](Pruebas-Manuales-Sprint-3) :construction:
-- Pruebas Automatizadas :construction:
+- [Pruebas Automatizadas](Pruebas-Automatizadas-Sprint-3) :construction:
 - Reporte de perfilamiento :construction:
 - [Reporte del análisis de accesibilidad de la app](Reporte-Accesibilidad) :construction:
 - Buenas prácticas utilizadas :construction:
