@@ -14,3 +14,27 @@
 
 ### Enlace al video
 [Link](https://uniandes-my.sharepoint.com/:v:/g/personal/s_mascareno_uniandes_edu_co/ERqtsu4NaPlMs7KOIqCLIXQB57L26vXSWNOri2Kf51L2fg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=ACznmE)
+
+***
+
+## ESCENARIO 16 - HU07-Crear un Álbum
+
+### Acciones a realizar:
+* Abrir la aplicación. Navegar a la sección de Albums.
+* Seleccionar la opción para Crear un nuevo Álbum.
+* Llenar todos los campos requeridos para crear un nuevo álbum.
+* Seleccionar la opción para confirmar creación de álbum
+* Regresar al listado de Albums
+* Navegar al detalle del álbum creado
+* Verificar que los atributos coincidan con los del álbum creado.
+
+### Resultados esperados
+* Se indica con un toast el estatus de la creación del álbum.
+* El listado de albums contiene como primer elemento el álbum creado anteriormente.
+* El nombre del álbum mostrado coincide con el del álbum creado.
+* La imagen del álbum mostrado coincide con el del álbum creado.
+* La descripción del álbum mostrado coincide con el del álbum creado.
+* La fecha de lanzamiento del álbum mostrado coincide con el del álbum creado.
+
+### Enlace al video
+[Link](https://uniandes-my.sharepoint.com/:v:/g/personal/s_mascareno_uniandes_edu_co/EQwIfHxNjEREnF_-27khQSYB1xYIZj-VszR4Q-KtKacRFA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=rrvCgH)
