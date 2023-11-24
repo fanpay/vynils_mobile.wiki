@@ -53,7 +53,7 @@
 - Pruebas manuales :construction:
 - Pruebas Automatizadas :construction:
 - Reporte de perfilamiento :construction:
-- Reporte del análisis de accesibilidad de la app :construction:
+- [Reporte del análisis de accesibilidad de la app](Reporte-Accesibilidad) :construction:
 - Buenas prácticas utilizadas :construction:
 - Enlace directo APK :construction:
 - Código release :construction:
