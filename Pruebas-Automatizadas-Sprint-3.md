@@ -38,3 +38,22 @@
 
 ### Enlace al video
 [Link](https://uniandes-my.sharepoint.com/:v:/g/personal/s_mascareno_uniandes_edu_co/EQwIfHxNjEREnF_-27khQSYB1xYIZj-VszR4Q-KtKacRFA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=rrvCgH)
+
+***
+
+## ESCENARIO 17 - HU08-Comentar un Álbum
+
+### Acciones a realizar:
+* Abrir la aplicación. Navegar a la sección de albums
+* Desplazar hasta la primera tarjeta
+* Seleccionar la opción para agregar un comentario.
+* Verificar que el comentario se persiste en la base de datos y está relacionado con el álbum.
+
+### Resultados esperados
+* Se muestra un toast indicando si el comentario fue añadido con éxito o no.
+* El comentario está persistido en base de datos.
+* El comentario está asociado al álbum
+
+### Enlace al video
+Link
+
