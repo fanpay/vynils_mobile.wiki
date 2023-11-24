@@ -47,7 +47,7 @@
 - [Burndown chart](https://miro.com/app/board/uXjVNR6VHUU=/?share_link_id=816855321826)
 - [Distribución de actividades](https://github.com/fanpay/vynils_mobile/milestone/4)
 - [Reuniones](Reuniones#sprint-3)
-- Arquitectura del sistema :construction:
+- [Arquitectura del sistema](Arquitectura-del-sistema-‐-Sprint-%233)
 - Estrategia de pruebas :construction:
 - Enlace directo APK :construction:
 - Código release :construction:
