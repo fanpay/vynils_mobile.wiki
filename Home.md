@@ -54,7 +54,5 @@
 - [Pruebas Automatizadas](Pruebas-Automatizadas-Sprint-3) :construction:
 - Reporte de perfilamiento :construction:
 - [Reporte del análisis de accesibilidad de la app](Reporte-Accesibilidad)
-- Buenas prácticas utilizadas :construction:
 - Enlace directo APK :construction:
 - Código release :construction:
-- Retrospectiva S3 :construction:
