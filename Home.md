@@ -48,7 +48,7 @@
 - [Distribución de actividades](https://github.com/fanpay/vynils_mobile/milestone/4)
 - [Reuniones](Reuniones#sprint-3)
 - [Arquitectura del sistema](Arquitectura-del-sistema-‐-Sprint-%233)
-- [Micro-optimizaciones y rendimiento](Rendimiento-Sprint-2) :construction:
+- [Micro-optimizaciones y rendimiento](Rendimiento-Sprint-3)
 - Estrategia de pruebas :construction:
 - [Pruebas manuales](Pruebas-Manuales-Sprint-3) :construction:
 - [Pruebas Automatizadas](Pruebas-Automatizadas-Sprint-3) :construction:
