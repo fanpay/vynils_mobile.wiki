@@ -1,17 +1,16 @@
-## Escenario 5
+## Escenario 12
 
 ### Acciones a realizar en la prueba
-* Navegar desde el menú a la vista de artistas 
-* Visualizar el listado de artistas 
-* Hacer scroll a través del listado 
+* Seleccionar un coleccionista para ver su detalle 
+* Regresar al listado de coleccionistas 
+* 5 iteraciones de lo anterior 
 
 ### Resultados esperado
-* El listado muestra la misma cantidad de tarjetas a la cantidad de objetos que retorna el método GET del backend. 
-* Cada tarjeta muestra la imagen del artista y nombre del artista. 
-* El menú de navegación está resaltado en la sección de artistas. 
+* El detalle contiene el nombre, teléfono, y correo electrónico del coleccionista.
+* La vista del detalle tiene una flecha para regresar a la vista anterior.
 
 ### Enlace al Video
-[Link](https://uniandes-my.sharepoint.com/:v:/g/personal/s_mascareno_uniandes_edu_co/EXNWsCvqPSpJmNyv7fK0BlUBvSNy40Xd0Ir6q6sTphY_zQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=9ALbgZ)
+[Link](https://uniandes-my.sharepoint.com/:v:/g/personal/s_mascareno_uniandes_edu_co/ESb5pDa7je5Gpm1DNJJc_RABhczb4P_QY5aKozBNSV3fTA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=CtwVVA)
 
 ### Issues Encontrados
-[Issue](https://github.com/fanpay/vynils_mobile/issues/61)
+No se encontraron Issues
