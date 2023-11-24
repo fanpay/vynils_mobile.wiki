@@ -14,3 +14,26 @@
 
 ### Issues Encontrados
 No se encontraron Issues
+
+***
+
+## Escenario 13
+
+### Acciones a realizar en la prueba
+* Seleccionar la opción para añadir un albúm
+* Llenar el formulario
+* Presionar el botón para crear el álbum
+* Regresar al listado
+* Verificar que el álbum creado está siendo listado
+
+### Resultados esperado
+* Se indica la creación exitosa o no exitosa mediante un toast al usuario
+* El álbum creado aparece como el primero en el listado de albums.
+* La imagen es visible.
+* Al dar clic en el álbum, el detalle es mostrado correctamente
+
+### Enlace al Video
+[Link](https://uniandes-my.sharepoint.com/:v:/g/personal/s_mascareno_uniandes_edu_co/EaJMTMFOx3JKgS1bdW-BiFcBD70AsE4csWIO521t0_yAfg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=6U7S6L)
+
+### Issues Encontrados
+No se encontraron Issues
