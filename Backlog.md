@@ -10,4 +10,5 @@ HU | Nombre | PHU | Sprint |Responsable de Detalle
 [HU06](HU06) | Consultar la información detallada de coleccionista | 2|3|Johana Constanza Ojeda Ávila
 [HU07](HU07) | Crear Album | 5 | 3 | Fabián Andrés Payan Meneses | 
 [HU09](HU09)| Comentar un álbum | 5| 3 | Johana Constanza Ojeda Ávila | 
+[HU13](HU13)| Crear Premio | 3|3 | Fabián Andrés Payan Meneses | 
 [HU08](HU08)| Asociar tracks con un album | 3|BL | Fabián Andrés Payan Meneses | 
