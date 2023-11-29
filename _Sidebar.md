@@ -57,3 +57,4 @@
 - [Reporte del análisis de accesibilidad de la app](Reporte-Accesibilidad)
 - [Enlace directo APK](https://uniandes-my.sharepoint.com/:u:/g/personal/s_mascareno_uniandes_edu_co/EVVaMd5j52lPjjJ5ukNRB_gBJITBoUrC1SHpq5Z3Lsh7oA?e=dQ23U8)
 - [Código release](https://github.com/fanpay/vynils_mobile/tree/v1.2.0)
+- [Video DEMO v1.2.0](https://uniandes-my.sharepoint.com/:v:/g/personal/s_mascareno_uniandes_edu_co/EeQC7BMCX8pBuFniQwKwdGoBPgBxDuURjkkZKp-MgXU8Qg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=8lkAJH)
