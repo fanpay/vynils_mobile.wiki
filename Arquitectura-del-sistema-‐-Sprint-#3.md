@@ -43,8 +43,8 @@ Track | Pista musical del álbum
 ***
 
 ### Diagrama de paquetes
+![diagramas-Paquetes drawio](https://github.com/fanpay/vynils_mobile/assets/1879188/05f2c5f1-fff1-4be2-bad8-399f8fe2c74a)
 
-![diagramas-Paquetes drawio](https://github.com/fanpay/vynils_mobile/assets/1879188/af5ab215-afbf-478e-8a0a-4a1ec2c1725d)
 
 ***
 
