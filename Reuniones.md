@@ -28,4 +28,4 @@
   - [Reunión 1](https://uniandes-my.sharepoint.com/:v:/g/personal/f_payan_uniandes_edu_co/ESL4Hf3goAVLvBt6ODW2XSQB0EpmiGHBegpDmJD5lx8urw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=icOjwB)
 
 * Semana 8
-  - Reunión 2
+  - [Reunión 2](https://uniandes-my.sharepoint.com/:v:/g/personal/f_payan_uniandes_edu_co/EY21a6rrZI1Nv9-mOOhVi2ABR9_vm_cAlHb3f3zTqdzMeQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=figjWT)
