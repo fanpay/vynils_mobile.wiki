@@ -51,8 +51,8 @@
 - [Arquitectura del sistema](Arquitectura-del-sistema-‐-Sprint-%233)
 - [Micro-optimizaciones y rendimiento](Rendimiento-Sprint-3)
 - [Estrategia de Pruebas](https://github.com/fanpay/vynils_mobile/files/13536260/estrategia-pruebas-sprint3.pdf)
-- [Pruebas manuales](Pruebas-Manuales-Sprint-3) :construction:
-- [Pruebas Automatizadas](Pruebas-Automatizadas-Sprint-3) :construction:
+- [Pruebas manuales](Pruebas-Manuales-Sprint-3) 
+- [Pruebas Automatizadas](Pruebas-Automatizadas-Sprint-3) 
 - Reporte de perfilamiento :construction:
 - [Reporte del análisis de accesibilidad de la app](Reporte-Accesibilidad)
 - [Enlace directo APK](https://uniandes-my.sharepoint.com/:u:/g/personal/s_mascareno_uniandes_edu_co/EVVaMd5j52lPjjJ5ukNRB_gBJITBoUrC1SHpq5Z3Lsh7oA?e=dQ23U8)
