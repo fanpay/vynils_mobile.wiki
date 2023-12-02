@@ -55,5 +55,21 @@
 * El comentario está asociado al álbum
 
 ### Enlace al video
-Link
+[Link](https://youtu.be/qD9uFNRRRQU)
+
+***
+
+## ESCENARIO 18 - HU13-Crear un premio
+
+### Acciones a realizar:
+* Abrir la aplicación y navegar a la sección de coleccionistas
+* Oprimir el botón para crear premio
+* Verificar que el premio persiste en la base de datos.
+
+### Resultados esperados
+* Toast es mostrado al usuario para indicar si la acción tuvo éxito o no.
+* El premio ha sido añadido en el modelo de datos.
+
+### Enlace al video
+[Link](https://youtu.be/KZ7WS2GyKVg)
 
