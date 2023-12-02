@@ -52,7 +52,25 @@ No se encontraron Issues
 * El comentario ha sido añadido en el modelo de datos para el álbum seleccionado
 
 ### Enlace al Video
-Link
+[Link](https://youtu.be/lbwhZBcHW7A)
+
+### Issues Encontrados
+No se encontraron Issues
+***
+
+## Escenario 15 - HU13-Crear premio
+
+### Acciones a realizar en la prueba
+* Abrir la aplicación y navegar a la sección de coleccionistas
+* Oprimir el botón para crear premio
+* Verificar que el premio persiste en la base de datos.
+
+### Resultados esperado
+* Toast es mostrado al usuario para indicar si la acción tuvo éxito o no.
+* El premio ha sido añadido en el modelo de datos.
+
+### Enlace al Video
+[Link](https://youtu.be/A9DyzfrbP8M)
 
 ### Issues Encontrados
 No se encontraron Issues
